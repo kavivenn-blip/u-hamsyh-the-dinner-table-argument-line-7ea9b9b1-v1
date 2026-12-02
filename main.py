@@ -9,7 +9,7 @@ every run writes the exact same bytes.
 import os
 import stat
 
-ENTRY = "I put ice in my red wine because the bottle cost four dollars and the ice got promoted to sommelier."
+ENTRY = "I put ice in my red wine because the bottle cost four dollars and the ice got promoted to sommelier and fired the sommelier."
 
 OUTPUT_PATH = "/output/entry.txt"
 
